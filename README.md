@@ -1,10 +1,11 @@
 # Black Monday 1987: one-day 1% VaR backtest
 
+**Contributors.** Minttu Mannerkoski, Timothée Pommier, Isabella Raevel, Satyam Singh, Camille Valat.
+
 What one-day 1% Value-at-Risk did standard volatility and tail models assign to the S&P 500 before Black Monday, and how did those forecasts behave after the crash?
 
 This repository is a student portfolio version of the M2 group project *Heavy Tails & Black Swans* (Forecasting & Predictive Analysis, CentraleSupélec & ESSEC Business School). It is not an official school publication. The comparison uses only information available at previous closes.
 
-**Authors.** Isabella Raevel, Camille Valat, Minttu Mannerkoski, Axel Prouvost, Satyam Singh, Timothee Pommier.  
 **Portfolio note.** Axel Prouvost prepared this repository and the rolling VaR comparison for public release. The original group remote is [satyam15s/Forecasting-project](https://github.com/satyam15s/Forecasting-project).
 
 ## Main results
