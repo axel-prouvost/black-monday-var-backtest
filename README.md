@@ -122,8 +122,6 @@ python compare_models.py --dm-only
 | `outputs/crash_window.csv` | VaR on 16, 19, 20 October and 30 November 1987 |
 | `outputs/extremogram_rmse.csv` | Pre-crash extremogram RMSE, seed 1987 |
 
-GitHub Actions runs the event study, the crash-window table and the Diebold–Mariano tests on every push. The full rolling backtest is available from **Actions → Reproduce Black Monday analysis → Run workflow**.
-
 ## Data
 
 Closes come from a [fixed Yahoo Finance `^GSPC` snapshot](https://github.com/fja05680/dow-sp500-100-years/blob/52a1ddd481fc947e511f709896d4f2b3fb49fb0e/SP500.csv). The 16 and 19 October 1987 closes match Schwert (1989): 282.70 and 224.84.
